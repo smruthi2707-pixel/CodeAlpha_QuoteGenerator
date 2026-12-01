@@ -7,6 +7,10 @@ A Random Quote Generator developed as part of the CodeAlpha App Development Inte
 
 Daily Dose of Inspiration is a responsive web application that displays inspirational quotations from famous authors, poets and historical personalities.
 
+## Live Demo
+
+[Click here to visit Daily Dose of Inspiration](https://smruthi2707-pixel.github.io/CodeAlpha_QuoteGenerator/)
+
 ## Features
 
 - 200 famous quotations across 10 categories
