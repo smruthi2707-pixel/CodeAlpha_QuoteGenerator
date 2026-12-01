@@ -11,7 +11,7 @@ const buttonElement = document.getElementById("new-quote");
 
 // 2. Storage configuration
 
-const STORAGE_KEY = "dailyDoseQuoteState_v1";
+const STORAGE_KEY = "dailyDoseQuoteState_v2";
 
 let shuffledIndices = [];
 let currentIndex = 0;

@@ -1,30 +1,29 @@
+
 # Daily Dose of Inspiration
 
-A responsive Random Quote Generator developed as part of the CodeAlpha App Development Internship.
+A Random Quote Generator developed as part of the CodeAlpha App Development Internship.
 
 ## About the Project
 
-Daily Dose of Inspiration is an interactive web application that displays inspirational quotations from a collection of 200 unique quotes across 10 categories.
+Daily Dose of Inspiration is a responsive web application that displays inspirational quotations from famous authors, poets and historical personalities.
 
 ## Features
 
-- 200 unique quotations
-- 100 AI-generated original quotes and 100 famous quotations and sayings
-- Random quote displayed when the website opens
-- Fisher–Yates shuffle algorithm
-- No repeated quotes within each complete cycle
-- Automatic reshuffling after each cycle
-- Prevention of consecutive repetitions between cycles
-- Browser-based progress storage using localStorage
-- Responsive design for desktop, tablet and mobile
-- Keyboard accessibility and reduced-motion support
+- 200 famous quotations across 10 categories
+- Author attribution and literary source references
+- Random quote generation
+- Fisher-Yates shuffle algorithm
+- No repeated quotations within each shuffle cycle
+- Browser storage to preserve quote history
+- Responsive and mobile-friendly design
+- Clean lavender-themed user interface
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Web Storage API
+- Web Storage API (localStorage)
 - Git and GitHub
 
 ## Project Structure
@@ -41,48 +40,43 @@ CodeAlpha_QuoteGenerator/
 
 ## How It Works
 
-The application uses the Fisher–Yates shuffle algorithm to randomly arrange quote indices. Each quote is displayed once per cycle before the collection is reshuffled.
+The application uses the Fisher-Yates shuffle algorithm to randomize the quotation collection.
 
-The application stores its progress using localStorage, allowing users to continue their quote cycle after refreshing or reopening the website in the same browser.
+Each quotation is displayed once per shuffle cycle. After all 200 quotations have been displayed, the application generates a new shuffled sequence.
 
-## Testing
-
-Automated testing was performed across two complete cycles, covering 400 quote displays.
-
-- First cycle: 200 unique quotes — Passed
-- Second cycle: 200 unique quotes — Passed
-- Consecutive repetition between cycles — None observed
+Browser localStorage preserves the shuffle progress between visits when storage is available.
 
 ## Run Locally
 
-Download or clone the repository.
-
-Open a terminal inside the project folder and run:
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
+3. Run the following command:
 
 ```bash
 python -m http.server 8000
 ```
 
-Visit http://localhost:8000 in your browser.
-
-## Learning Outcomes
-
-- Frontend web development
-- Responsive web design
-- DOM manipulation
-- JavaScript event handling
-- Arrays, objects, functions and loops
-- Randomization algorithms
-- JSON and browser storage
-- Software testing and debugging
-- Version control and deployment
+4. Open http://localhost:8000 in your browser.
 
 ## Quotation Credits
 
-AI-generated original quotations are credited to Daily Dose Originals. Famous quotations are credited to their respective authors or traditional sources where known. Some attributions and translations require further verification.
+The collection contains quotations selected from historical literary works, poems, essays and plays.
+
+Author names and source references are included in the quotation dataset. Some wording and attributions may vary between editions and require further verification.
+
+## Learning Outcomes
+
+- HTML structure and semantic elements
+- CSS styling and responsive design
+- JavaScript arrays, objects and functions
+- DOM manipulation
+- Event handling
+- Randomization algorithms
+- Browser storage
+- Software testing
+- Git and GitHub version control
 
 ## Developer
 
 S Smruthi
 
-App Development Intern — CodeAlpha
