@@ -1,0 +1,264 @@
+/* ========================================
+   DAILY DOSE OF INSPIRATION
+   CodeAlpha Random Quote Generator
+   ======================================== */
+
+
+/* 1. Theme colours */
+
+:root {
+    --primary-color: #5b4b9a;
+    --text-color: #342452;
+    --muted-color: #665575;
+    --background-color: #f0edff;
+    --card-color: #ffffff;
+    --border-color: #dcd3ed;
+}
+
+
+/* 2. Universal styling */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* 3. Page layout */
+
+body {
+    background: linear-gradient(
+        135deg,
+        var(--background-color),
+        #dcd3ed
+    );
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    margin: 0;
+    padding: 20px;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 700px;
+}
+
+
+/* 4. Heading and subtitle */
+
+h1 {
+    color: var(--text-color);
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+.subtitle {
+    color: var(--muted-color);
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* 5. Quote card */
+
+.quote-box {
+    background-color: var(--card-color);
+
+    padding: 45px;
+    margin: 20px 0;
+
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(52, 36, 82, 0.12);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* 6. Decorative quotation mark */
+
+.quote-box::before {
+    content: "“";
+
+    font-family: Georgia, serif;
+    font-size: 90px;
+
+    color: var(--primary-color);
+    line-height: 0.8;
+}
+
+
+/* 7. Quote and author container */
+
+.quote-box > div {
+    width: 100%;
+    min-height: 180px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* 8. Quote text */
+
+#quote {
+    color: var(--text-color);
+
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+
+    margin: 15px 0;
+}
+
+
+/* 9. Author name */
+
+#author {
+    color: var(--muted-color);
+
+    font-size: 18px;
+    font-style: italic;
+
+    margin-top: 10px;
+    margin-bottom: 30px;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* 10. New Quote button */
+
+#new-quote {
+    background-color: var(--primary-color);
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    padding: 15px 30px;
+
+    border: none;
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* Button hover */
+
+#new-quote:hover {
+    background-color: #563a91;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px rgba(118, 85, 181, 0.3);
+}
+
+
+/* Button click */
+
+#new-quote:active {
+    transform: scale(0.96);
+}
+
+
+/* Keyboard accessibility */
+
+#new-quote:focus-visible {
+    outline: 3px solid var(--text-color);
+    outline-offset: 4px;
+}
+
+
+/* 11. Footer */
+
+footer {
+    color: var(--muted-color);
+    font-size: 15px;
+    margin-top: 30px;
+}
+
+
+/* 12. Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .quote-box {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .quote-box::before {
+        font-size: 70px;
+    }
+
+    .quote-box > div {
+        min-height: 150px;
+    }
+
+    #quote {
+        font-size: 22px;
+    }
+
+    #author {
+        font-size: 16px;
+    }
+
+    #new-quote {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
+
+
+/* 13. Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #new-quote {
+        transition: none;
+    }
+
+    #new-quote:hover,
+    #new-quote:active {
+        transform: none;
+    }
+}
